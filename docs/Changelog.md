@@ -1,6 +1,6 @@
 # Changelog
 
-## TBA
+## 4.0.0
 - Bumped dependency `PowerAuth2` to `2.1.x`.
 - Bumped dependency `WultraPowerAuthNetworking` to `3.0.x`.
 - Raised minimum deployment target from iOS 13.0 to iOS 15.0.
