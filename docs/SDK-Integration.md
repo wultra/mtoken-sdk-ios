@@ -38,13 +38,9 @@ let package = Package(
 )
 ```
 
-## Cocoapods
+## CocoaPods
 
-Add the following dependency to your Podfile:
-
-```rb
-pod 'WultraMobileTokenSDK'
-```
+CocoaPods integration is no longer available due to the fact that the project is in maintenance mode. Please migrate to Swift Package Manager.
 
 ## Guaranteed PowerAuth Compatibility
 

@@ -22,7 +22,7 @@ let package = Package(
                 .product(name: "WultraPowerAuthNetworking", package: "networking-apple")
             ],
             path: "WultraMobileTokenSDK",
-            exclude: ["ConfigFiles/Config.xcconfig", "ConfigFiles/Debug.xcconfig", "ConfigFiles/Release.xcconfig", "Info.plist", "Podfile"]
+            exclude: ["ConfigFiles/Config.xcconfig", "ConfigFiles/Debug.xcconfig", "ConfigFiles/Release.xcconfig", "Info.plist"]
         )
     ],
     swiftLanguageVersions: [.v5]

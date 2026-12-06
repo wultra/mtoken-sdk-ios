@@ -1,6 +1,7 @@
 # Changelog
 
 ## TBA
+- Removed CocoaPods support. Please migrate to Swift Package Manager.
 - Bumped dependency `PowerAuth2` to `2.1.x`.
 - Bumped dependency `WultraPowerAuthNetworking` to `3.0.x`.
 - Raised minimum deployment target from iOS 13.0 to iOS 15.0.

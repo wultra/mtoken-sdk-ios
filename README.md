@@ -8,8 +8,7 @@
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/wultra/mtoken-sdk-ios)
 ![date](https://img.shields.io/github/release-date/wultra/mtoken-sdk-ios)
 ![SPM](https://img.shields.io/badge/Swift_Package_Manager-%F0%9F%91%8D-F4412B)
-[![pod](https://img.shields.io/badge/CocoaPods-%F0%9F%91%8D-fb0006)](https://cocoapods.org/pods/WultraMobileTokenSDK)
-![platform](https://img.shields.io/cocoapods/p/WultraMobileTokenSDK)
+![platform](https://img.shields.io/badge/platform-iOS-lightgrey)
 [![license](https://img.shields.io/github/license/wultra/mtoken-sdk-ios)](LICENSE)
 
 __Wultra Mobile Token SDK__ provides APIs for secure operation approval, push notifications, inbox messages, and OIDC flows.

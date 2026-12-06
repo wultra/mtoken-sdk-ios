@@ -3,19 +3,11 @@
   "_info": "It defines files that contains version number that should be updated during the release preparation.",
   "library": {
     "name": "mtoken-sdk-ios",
-    "type": "ios-oss",
-    "podspec": "WultraMobileTokenSDK.podspec"
+    "type": "ios-oss"
   },
   "scriptVersion": 2,
   "devVersion": "0.0.1-dev",
   "files": [
-    {
-      "description": "Cocoapods definition file.",
-      "path": "WultraMobileTokenSDK.podspec",
-      "type": "version_replace",
-      "match": "\n  s.version = '%VERSION%'\n",
-      "devChange": true
-    },
     {
       "description": "Info.plist file.",
       "path": "WultraMobileTokenSDK/Info.plist",
@@ -34,13 +26,6 @@
       "path": "docs/Changelog.md",
       "type": "verify_not_containing",
       "match": "- TBA"
-    }
-  ],
-  "scripts": [
-    {
-      "type": "bash",
-      "script": "pod lib lint --allow-warnings",
-      "description": "run pod lint"
     }
   ]
 }

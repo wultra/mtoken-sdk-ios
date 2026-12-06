@@ -17,7 +17,6 @@ In this file, you'll find several topics that will help you with the contributio
 Before you start development, make sure you have the following prerequisites:
 - macOS machine
 - [Xcode](https://developer.apple.com/xcode/) installed.
-- [CocoaPods](https://guides.cocoapods.org/using/getting-started.html) installed (`brew install cocoapods`)
 
 Open `WultraMobileTokenSDK.xcodeproj` in Xcode. Dependencies are resolved with Swift Package Manager automatically. The command-line build and test scripts resolve Swift package dependencies before running.
 
@@ -33,7 +32,6 @@ mtoken-sdk-ios/
 ├── README.md                           # Project overview and documentation
 |── scripts/                            # Scripts for building, testing, releasing
 ├── WultraMobileTokenSDK/               # Main SDK source code
-├── WultraMobileTokenSDK.podspec        # CocoaPods definition file
 ├── WultraMobileTokenSDK.xcodeproj      # Xcode project file
 └── WultraMobileTokenSDKTests/          # Unit and integration tests for the SDK
     ├── Configs/                        # Test configurations (environment variables, etc.)
@@ -100,9 +98,8 @@ This project follows [Semantic Versioning (SemVer 2.0.0)](https://semver.org/). 
 > 
 > If you pass a `--verify` flag to the script, it will check if all the files are updated correctly and will not allow you to proceed with the release if any of the files are not updated.
 
-> After the release is published, run `scripts/prepare-release.sh --prepare-dev` to restore development metadata. On development branches, the podspec version must be `0.0.1-dev`, while the `Info.plist` `CFBundleShortVersionString` remains the numeric `0.0.1`. Release preparation updates both to the numeric release version.
+> After the release is published, run `scripts/prepare-release.sh --prepare-dev` to restore development metadata. The `Info.plist` `CFBundleShortVersionString` remains the numeric `0.0.1` on development branches. Release preparation updates it to the numeric release version.
 
-- updated `WultraMobileTokenSDK.podspec` file with the new version number
 - updated `WultraMobileTokenSDK/Info.plist` file with the new version number
 - updated `docs/Changelog.md` file with the new version number and a summary of the changes for Wultra developers documentation
 - updated `docs/SDK-Integration.md` file with the new version number for the integration example
@@ -129,11 +126,9 @@ This project follows [Semantic Versioning (SemVer 2.0.0)](https://semver.org/). 
     - specify the `1.2.0` version as the release version
     - the pipeline will verify that all the files are updated correctly and that the git history is linear
     - the pipeline will automatically create a new tag `1.2.0` in the repository
-    - the pipeline will also automatically publish the new version to Cocoapods
 11. Create a new release on GitHub:
     - Go to the "Releases" section of the repository.
     - Click on "Draft a new release".
     - Select the `1.2.0` tag you just created.
     - Fill in the release title and description. The description should contain a summary of the changes made in the release, which can be copied from the `docs/Changelog.md` file.
-12. Verify that the release is published on Cocoapods.
-13. Update the documentation on the [developers.wultra.com](https://developers.wultra.com) portal with the new version information.
+12. Update the documentation on the [developers.wultra.com](https://developers.wultra.com) portal with the new version information.
