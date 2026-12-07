@@ -8,13 +8,14 @@
     "versionPattern": "<key>CFBundleShortVersionString</key>\\s*<string>([^<]+)</string>"
   },
   "scriptVersion": 2,
-  "devVersion": "0.0.1-dev",
+  "devVersion": "0.0.1",
   "files": [
     {
       "description": "Info.plist file.",
       "path": "WultraMobileTokenSDK/Info.plist",
       "type": "version_replace",
-      "match": "    <key>CFBundleShortVersionString</key>\n    <string>%VERSION%</string>"
+      "match": "    <key>CFBundleShortVersionString</key>\n    <string>%VERSION%</string>",
+      "devChange": true
     },
     {
       "description": "Changelog for the Wultra documentation.",
