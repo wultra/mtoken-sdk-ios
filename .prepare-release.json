@@ -3,7 +3,9 @@
   "_info": "It defines files that contains version number that should be updated during the release preparation.",
   "library": {
     "name": "mtoken-sdk-ios",
-    "type": "ios-oss"
+    "type": "ios-oss",
+    "versionFile": "WultraMobileTokenSDK/Info.plist",
+    "versionPattern": "<key>CFBundleShortVersionString</key>\\s*<string>([^<]+)</string>"
   },
   "scriptVersion": 2,
   "devVersion": "0.0.1-dev",
