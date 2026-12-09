@@ -54,7 +54,7 @@ The `WMTOperationsPollingOptions` class has been removed for simplification. If 
 
 5. **Subspecs removal**
 
-`Operations`, `Push`, and `Inbox` are no longer separate modules. Use the single `WultraMobileTokenSDK` library.
+`Operations`, `Push`, and `Inbox` subspecs are no longer available for Cocoapods integration.
 
 
 ## Implement status in WMTUserOperation

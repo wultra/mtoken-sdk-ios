@@ -20,7 +20,11 @@ Update your package requirements to `WultraMobileTokenSDK` `3.0.0`. Remove any e
 
 ### CocoaPods
 
-CocoaPods integration is no longer available. Please migrate to Swift Package Manager.
+```rb
+pod 'WultraMobileTokenSDK', '~> 3.0'
+```
+
+The `WultraMobileTokenSDK` podspec now requires `PowerAuth2 ~> 2.0` and `WultraPowerAuthNetworking ~> 2.0`. Remove `PowerAuthCore` from your `Podfile` if you previously listed it explicitly.
 
 ### Minimum deployment target
 
