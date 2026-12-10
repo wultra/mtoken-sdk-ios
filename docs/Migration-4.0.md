@@ -1,8 +1,8 @@
-# Migration from 3.1.x to 3.2.x
+# Migration from 3.1.x to 4.0.x
 
-Version `3.2.x` updates the underlying security and networking libraries:
+Version `4.0.x` updates the underlying security and networking libraries:
 
-| Dependency | 3.1.x | 3.2.x |
+| Dependency | 3.1.x | 4.0.x |
 |---|---:|---:|
 | `PowerAuth2` | `2.0.x` | `2.1.x` |
 | `WultraPowerAuthNetworking` | `2.1.x` | `3.0.x` |

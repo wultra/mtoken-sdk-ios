@@ -38,19 +38,15 @@ let package = Package(
 )
 ```
 
-## Cocoapods
+## CocoaPods
 
-Add the following dependency to your Podfile:
-
-```rb
-pod 'WultraMobileTokenSDK'
-```
+CocoaPods integration is no longer available due to the fact that the project is in maintenance mode. Please migrate to Swift Package Manager.
 
 ## Guaranteed PowerAuth Compatibility
 
 | WMT SDK               | PowerAuth SDK |
 |-----------------------|---------------|
-| `3.2.x`               | `2.1.x`       |
+| `4.0.x`               | `2.1.x`       |
 | `3.0.x` - `3.1.x`     | `2.0.x`       |
 | `2.0.x` - `2.4.x`     | `1.9.x`       |
 | `1.12.x`              | `1.9.x`       |

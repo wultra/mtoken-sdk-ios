@@ -9,7 +9,7 @@ Review only PR and repository content already available. Do not run or suggest
 commands, scripts, builds, tests, linters, formatters, validation tasks, or Git
 operations. Determine the repository, PR target/base, and head from available
 content only. This is `WultraMobileTokenSDK`, an iOS 13+ Swift 5 SDK distributed
-by SPM and CocoaPods. Its public library target is `WultraMobileTokenSDK`; it
+by SPM. Its public library target is `WultraMobileTokenSDK`; it
 depends on `PowerAuth2` and `WultraPowerAuthNetworking`.
 
 ## Decision and communication rules
@@ -62,11 +62,10 @@ async conversion merely for modernity.
 ## Release, docs, and test evidence
 
 `.prepare-release.json` and `.github/CONTRIBUTING.md` define release metadata:
-`WultraMobileTokenSDK.podspec`, `WultraMobileTokenSDK/Info.plist`,
-`docs/SDK-Integration.md`, and `docs/Changelog.md`. For a release-to-`develop`
-PR, the podspec development version must be `0.0.1-dev`, while the Info.plist
+`WultraMobileTokenSDK/Info.plist`, `docs/SDK-Integration.md`, and
+`docs/Changelog.md`. For a release-to-`develop` PR, the Info.plist
 `CFBundleShortVersionString` must remain the numeric `0.0.1`; flag a different
-declared version in either file. Otherwise, assess version changes only when the
+declared version. Otherwise, assess version changes only when the
 PR is release preparation.
 
 `docs/SDK-Integration.md` also contains a "Guaranteed PowerAuth Compatibility"
